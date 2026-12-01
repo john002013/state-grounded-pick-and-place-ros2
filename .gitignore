@@ -1,0 +1,21 @@
+# ROS 2 / colcon
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Secrets
+.env
+*.key
+
+# Runtime output
+trials/
+attempt_history.json
+robot_operations.log
+run.log
+analysis/out/

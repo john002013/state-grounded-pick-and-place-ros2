@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<robot name="panda" xmlns:xacro="http://www.ros.org/wiki/xacro">
+    <xacro:include filename="$(find moveit2_description)/urdf/panda.xacro"/>
+    <xacro:include filename="$(find moveit2_description)/urdf/gazebo.xacro"/>
+    <xacro:include filename="$(find moveit2_description)/urdf/ros2_control.xacro"/>
+    <xacro:include filename="$(find moveit2_description)/urdf/sensor.xacro"/>
+</robot>

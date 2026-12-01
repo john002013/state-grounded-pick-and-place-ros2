@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Vision-Based Language-Conditioned Pick-and-Place with State-Grounded Verification and Bounded Recovery in ROS 2"
+type: software
+authors:
+  - family-names: Babalola
+    given-names: John Abidemi
+    affiliation: "Ladoke Akintola University of Technology, Ogbomoso, Nigeria"
+    orcid: "https://orcid.org/0009-0006-2728-5773"
+  - family-names: Oladepo
+    given-names: Caleb Olugbenga
+    affiliation: "Ladoke Akintola University of Technology, Ogbomoso, Nigeria"
+    orcid: "https://orcid.org/0009-0008-9393-8431"
+license: MIT
+keywords:
+  - ROS 2
+  - MoveIt2
+  - Gazebo
+  - LLM agents
+  - language-conditioned manipulation
+  - failure recovery
+  - state verification

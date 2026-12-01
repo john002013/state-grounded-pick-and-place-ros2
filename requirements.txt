@@ -1,0 +1,7 @@
+# Agent and trial runner (ROS 2 Humble, Gazebo Fortress and MoveIt2 are installed separately)
+langchain-core
+langchain-classic
+langchain-groq
+pydantic
+numpy
+# The colour detector also needs OpenCV and cv_bridge (install through ROS: ros-humble-cv-bridge, python3-opencv)

@@ -1,0 +1,14 @@
+trials in file: 33 rows, 24 trial ids, 24 valid, pending/infra: []
+
+A  Open loop: success 1/8 [0.02,0.47] | claims 7 | false success 3/7 [0.16,0.75] | false failure 0 | recovery yield 0/0 | trials with motion_failed 3/8 | median agent time 218s | median tool calls 2
+B  Status only: success 0/8 [0.00,0.32] | claims 8 | false success 0/8 [0.00,0.32] | false failure 0 | recovery yield 0/8 | trials with motion_failed 8/8 | median agent time 500s | median tool calls 6
+C  Full evidence: success 4/8 [0.22,0.78] | claims 8 | false success 0/8 [0.00,0.32] | false failure 0 | recovery yield 3/7 | trials with motion_failed 6/8 | median agent time 641s | median tool calls 8
+
+McNemar exact C vs B: 8 paired scenes, C only 4, B only 0, p = 0.125
+McNemar exact C vs A: 8 paired scenes, C only 3, A only 0, p = 0.250
+McNemar exact A vs B: 8 paired scenes, A only 1, B only 0, p = 1.000
+
+controller causes A: {'partial_grasp': 4, 'not_holding': 4, 'motion_failed': 3}
+controller causes B: {'motion_failed': 12, 'missed_grasp': 4, 'already_holding': 12, 'partial_grasp': 4}
+controller causes C: {'motion_failed': 9, 'already_holding': 3, 'partial_grasp': 6, 'missed_grasp': 5, 'retry_limit': 1}
+no recorded claim: ['perturbed_B_1_A']

@@ -1,0 +1,22 @@
+name: analysis
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  reproduce-results:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r analysis/requirements.txt
+      - name: Re-run the analysis
+        run: python3 analysis/analyze.py data/trials.csv analysis/out
+      - name: Compare with the committed summary
+        run: diff analysis/out/results_summary.txt data/results_summary.txt
+      - name: Check that no API key is committed
+        run: |
+          if grep -rIn "gsk_" --exclude-dir=.git --exclude-dir=.github .; then echo "API key found"; exit 1; fi

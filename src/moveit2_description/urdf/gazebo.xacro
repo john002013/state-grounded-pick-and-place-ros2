@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="panda">
+
+  <!-- ROS 2 Control -->
+
+  <!-- ROS 2 Humble -->
+  <gazebo>
+    <xacro:if value="$(arg is_ignition)">
+      <plugin filename="ign_ros2_control-system" name="ign_ros2_control::IgnitionROS2ControlPlugin">
+        <parameters>$(find moveit_controller)/config/moveit2_controllers.yaml</parameters>
+      </plugin>
+      <plugin filename="ignition-gazebo-sensors-system" name="ignition::gazebo::systems::Sensors">
+        <render_engine>ogre2</render_engine>
+      </plugin>
+      </xacro:if>
+
+    <!-- ROS 2 Iron or above -->
+    <xacro:unless value="$(arg is_ignition)">
+      <plugin filename="gz_ros2_control-system" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+        <parameters>$(find moveit_controller)/config/moveit2_controllers.yaml</parameters>
+      </plugin>
+      <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+        <render_engine>ogre2</render_engine>
+      </plugin>
+    </xacro:unless>
+  </gazebo>
+
+  <!-- Contact sensors on the gripper fingers -->
+  <gazebo reference="panda_leftfinger">
+    <sensor name="left_finger_contact" type="contact">
+      <contact>
+        <collision>panda_leftfinger_collision</collision>
+      </contact>
+      <topic>/left_finger/contact</topic>
+      <update_rate>100</update_rate>
+    </sensor>
+  </gazebo>
+
+  <gazebo reference="panda_rightfinger">
+    <sensor name="right_finger_contact" type="contact">
+      <contact>
+        <collision>panda_rightfinger_collision</collision>
+      </contact>
+      <topic>/right_finger/contact</topic>
+      <update_rate>100</update_rate>
+    </sensor>
+  </gazebo>
+
+</robot>
