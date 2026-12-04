@@ -407,7 +407,7 @@ The original code in this repository is released under the [MIT License](LICENSE
 
 If you use this work, please cite it as below. A manuscript is in preparation, and this entry will be updated when it is available.
 
-> Babalola, J. A. and Oladepo, C. O. (2026). *Vision-Based Language-Conditioned Pick-and-Place with State-Grounded Verification and Bounded Recovery in ROS 2.* Manuscript in preparation. Ladoke Akintola University of Technology, Ogbomoso, Nigeria.
+> Babalola, J. A. and Oladepo, C. O. (2026). Vision-Based Language-Conditioned Pick-and-Place with State-Grounded Verification and Bounded Recovery in ROS 2. *Discover Computer Vision*. (Manuscript submitted for publication).
 
 GitHub's "Cite this repository" button reads [`CITATION.cff`](CITATION.cff).
 
@@ -415,7 +415,7 @@ GitHub's "Cite this repository" button reads [`CITATION.cff`](CITATION.cff).
 
 ## Authors
 
-**John Abidemi Babalola** (corresponding author) and **Caleb Olugbenga Oladepo**
+**John Abidemi Babalola** (corresponding author) and **Caleb Olugbenga Oladepo** (corresponding author)
 Department of Electronic and Electrical Engineering, Faculty of Engineering and Technology, Ladoke Akintola University of Technology, Ogbomoso, Nigeria.
 
 ---
